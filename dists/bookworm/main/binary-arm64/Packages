@@ -1,25 +1,25 @@
 Package: dxrt-driver-dkms
-Version: 2.7.0-2
+Version: 2.7.1-2
 Architecture: all
 Maintainer: Lee Huseong <hslee@deepx.ai>
-Installed-Size: 1185
+Installed-Size: 1224
 Depends: dkms, build-essential
 Recommends: linux-headers-generic | linux-headers-amd64 | linux-headers-arm64 | linux-headers-armmp | raspberrypi-kernel-headers
 Homepage: https://deepx.ai
 Priority: optional
 Section: kernel
-Filename: pool/main/d/dxrt-driver-dkms/dxrt-driver-dkms_2.7.0-2_all.deb
-Size: 209306
-SHA256: 36ff756cdfee8312d26a1a9b1abb1a9ea58bd764798be17ad9cec89b838cd4b5
-SHA1: a3b542555a5389c01d77065287509ca7075508ac
-MD5sum: 520bfc687c7f99f8a8b15ac1ecf5d3d4
+Filename: pool/main/d/dxrt-driver-dkms/dxrt-driver-dkms_2.7.1-2_all.deb
+Size: 213936
+SHA256: 058b2e61a6a3e8b710af4bd2054dcbdf431c8ea8bd57c5c9ce1b1d61e963e844
+SHA1: c6cde75dd92e1dd87f94521652d8dc9711016f30
+MD5sum: 2f01bcde157468fea46c20247b04e608
 Description: A DEEPX NPU Driver
 
 Package: libdxrt-bin
-Version: 3.5.0
+Version: 3.5.1
 Architecture: arm64
 Maintainer: DEEPX Runtime Team <rt@deepx.ai>
-Installed-Size: 24364
+Installed-Size: 24957
 Depends: libc6 (>= 2.27), libgcc-s1 (>= 4.0), libncurses6 (>= 6), libstdc++6 (>= 10.2), libtinfo6 (>= 6)
 Recommends: python3 (>= 3.8), python3-pip
 Conflicts: libdxrt
@@ -27,11 +27,11 @@ Replaces: libdxrt
 Homepage: https://deepx.ai
 Priority: optional
 Section: libs
-Filename: pool/main/libd/libdxrt-bin/libdxrt-bin_3.5.0_arm64.deb
-Size: 7286898
-SHA256: f7c942ddfa325f435de3ab9a42b32b322f97dacff7f3468a37e32a6386a03681
-SHA1: added3a3d4babc85de6a9fa0701b6a4a1d6530f5
-MD5sum: f8cf5f3788af342f07bf7bd38ebc2546
+Filename: pool/main/libd/libdxrt-bin/libdxrt-bin_3.5.1_arm64.deb
+Size: 7372050
+SHA256: 9ba6c9af7da6d06391172401eb6a8d0ec5204e4c76d16a45a09e27ba570a3644
+SHA1: 338af9ded722d27995da7b97349b9d65cab36bdd
+MD5sum: b2a0b1b33bb59a41ccd3171365f43d05
 Description: DEEPX Runtime Library (pre-built binary package)
  DEEPX Runtime (DXRT) library for running neural network inference
  on DEEPX NPU hardware.

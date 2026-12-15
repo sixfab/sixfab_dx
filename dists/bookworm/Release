@@ -1,19 +1,19 @@
 Origin: Aziz Aydin
 Label: sixfab_dx
 Codename: bookworm
-Date: Mon, 09 Nov 2026 08:32:25 UTC
+Date: Tue, 15 Dec 2026 11:37:53 UTC
 Architectures: arm64
 Components: main
 Description: Sixfab DX APT
 MD5Sum:
- c621e6562431e55c0a300936c4a2b7b0 3726 main/binary-arm64/Packages
- 55353c5c315794931b39852019c8cb01 1718 main/binary-arm64/Packages.gz
+ 760994a7b7ad991908e2417f0f0fc79d 3726 main/binary-arm64/Packages
+ 3bcaa918d741ff1c48ee6ff36fc8f6f9 1718 main/binary-arm64/Packages.gz
  62bbe8e9a5b3c0b4f887de1c244290eb 99 main/binary-arm64/Release
 SHA1:
- 62d1429601cef7d98262a1a387ce4aa1998e8181 3726 main/binary-arm64/Packages
- 05a914207f083c433fdf76fdfefe6fcecc0a1e8a 1718 main/binary-arm64/Packages.gz
+ f81ceb878da1c2be74b5f079dc210b61749a57b1 3726 main/binary-arm64/Packages
+ 577d7d8f4b53c97590359c8df903c2702a12b8f4 1718 main/binary-arm64/Packages.gz
  4c45caec24797d7efb05c9dced1ee991e2397428 99 main/binary-arm64/Release
 SHA256:
- dd7c3c9088548ff8ba5c3484619df36fea84c1423da1f2f9ebd9cd994693b644 3726 main/binary-arm64/Packages
- edb485663174ddee49b156ebbeacc00096c98bbd3169777ea9c7c25a0c8f5ea2 1718 main/binary-arm64/Packages.gz
+ 6a1df991c63a94fdecf31b18c573958ff0c92b39cc04fdf2d497ee1a765c313b 3726 main/binary-arm64/Packages
+ c6f494452689b3d6bbdba11a6b294d17c14bb6191f65fab44a2e6f849d4c0375 1718 main/binary-arm64/Packages.gz
  0216ae9b6d75e987c1fe5b35acc402b1bbb575455fb8fe6b5763b410660df074 99 main/binary-arm64/Release
