@@ -1,19 +1,19 @@
 Origin: Aziz Aydin
 Label: sixfab_dx
 Codename: trixie
-Date: Tue, 15 Dec 2026 11:37:39 UTC
+Date: Tue, 15 Dec 2026 11:52:00 UTC
 Architectures: arm64
 Components: main
 Description: Sixfab DX APT
 MD5Sum:
- 6df27ff26fe98ef7d6824af8395c2623 3690 main/binary-arm64/Packages
- e0d8b26fb12cfc0f0872ee4c230de8ad 1703 main/binary-arm64/Packages.gz
+ 89d033cd0050b0ab0e7ee299130886d8 3690 main/binary-arm64/Packages
+ c0c709765cb5cfaf3ee8b28389f4b93d 1712 main/binary-arm64/Packages.gz
  62bbe8e9a5b3c0b4f887de1c244290eb 99 main/binary-arm64/Release
 SHA1:
- 6f1f277b9074d56353fcdd8b836a8c19ded2ce07 3690 main/binary-arm64/Packages
- c2dd5f3ddc3d69eadbfc401ae528048ed72efb73 1703 main/binary-arm64/Packages.gz
+ e77f2ca67b8229bc109e390850253d09f20bd0e9 3690 main/binary-arm64/Packages
+ aabd8c47614b42649512c9a16d439f5e669fcba1 1712 main/binary-arm64/Packages.gz
  4c45caec24797d7efb05c9dced1ee991e2397428 99 main/binary-arm64/Release
 SHA256:
- 7d90b6c018e099da4407b53c455f0b1769fb69497af9abe1053d9db1e592e258 3690 main/binary-arm64/Packages
- 1735202fec38a3c1dca854ed3a82bac8a80f0686693084b3c2859d907a957abc 1703 main/binary-arm64/Packages.gz
+ 5e6546ebb66ed34b71019e892cb9925b08deb3f70abe72cd91f53c93cedd10b4 3690 main/binary-arm64/Packages
+ d0e646eee090972f981c826c035e382f0ebe65f3beee7733676313ab87823a46 1712 main/binary-arm64/Packages.gz
  0216ae9b6d75e987c1fe5b35acc402b1bbb575455fb8fe6b5763b410660df074 99 main/binary-arm64/Release

@@ -4,35 +4,35 @@ Hash: SHA512
 Origin: Aziz Aydin
 Label: sixfab_dx
 Codename: bookworm
-Date: Tue, 15 Dec 2026 11:37:53 UTC
+Date: Tue, 15 Dec 2026 11:52:19 UTC
 Architectures: arm64
 Components: main
 Description: Sixfab DX APT
 MD5Sum:
- 760994a7b7ad991908e2417f0f0fc79d 3726 main/binary-arm64/Packages
- 3bcaa918d741ff1c48ee6ff36fc8f6f9 1718 main/binary-arm64/Packages.gz
+ d3a53605d32d00a0e1d74447fde8e160 3726 main/binary-arm64/Packages
+ 432295fa59c0c31c573fbb4491fd2814 1722 main/binary-arm64/Packages.gz
  62bbe8e9a5b3c0b4f887de1c244290eb 99 main/binary-arm64/Release
 SHA1:
- f81ceb878da1c2be74b5f079dc210b61749a57b1 3726 main/binary-arm64/Packages
- 577d7d8f4b53c97590359c8df903c2702a12b8f4 1718 main/binary-arm64/Packages.gz
+ 8851ad28aef5eb9a1fccd69f6556614dc54d8a8d 3726 main/binary-arm64/Packages
+ a8604705f9d01c0c3b96f9678bf77f2121e176db 1722 main/binary-arm64/Packages.gz
  4c45caec24797d7efb05c9dced1ee991e2397428 99 main/binary-arm64/Release
 SHA256:
- 6a1df991c63a94fdecf31b18c573958ff0c92b39cc04fdf2d497ee1a765c313b 3726 main/binary-arm64/Packages
- c6f494452689b3d6bbdba11a6b294d17c14bb6191f65fab44a2e6f849d4c0375 1718 main/binary-arm64/Packages.gz
+ 662895f5da5bd7214b3fc7976f91581d83366f1f10e7f5d60bec39edade49398 3726 main/binary-arm64/Packages
+ d261108e591bd6a4ab2ca990305b87e90f7fb8c71eab3f2821758cb3bc51b212 1722 main/binary-arm64/Packages.gz
  0216ae9b6d75e987c1fe5b35acc402b1bbb575455fb8fe6b5763b410660df074 99 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEAG6rXNrKaEe5/lvaWnBHsVF741QFAmshJpEACgkQWnBHsVF7
-41RZHhAAjH/t4V9dQGW6KpaZ+QdaFkWtHFSqra7HBFOYIfc3JsROn2T6vWaEzbhO
-NSDgxxJAYKkjWqqnqxu3Jn/Pk+J5iFmJHCGPpUMCilqG8TDjj0oBMcGs65h7B59S
-tErZ8woEpqalbVnJa0NaqIQYW5CgNxWasR36gH/Jx30kxEUNoFr2OaAIZYloymGK
-eQIorC0UntbehPDGPt0LQu/AeL66BC0Xzm9vQlltdUSsu0Hh2CV4vu7VH/jmp6jH
-6Bq0KVzqzT4s5GpU+of/9JW71BIe8aEX9wFQWFimTHUkvLIauEgcf/TxKSpHw1HD
-gtPYgsd3v8OIaPWP1DRve2W1xeWs1hrJi1W5nexBZO+K84rCqm+owYTi/Sqd4Zp4
-XgokKMU7o6D3IR+DODWVQrRpGMcE8T6NUkmQ9MT2KsN35w1+Oo3y3S/yCXSTc+sL
-bKU6dJZV/c7QWOigQ/VLVadJ3K/6aSWfPjt+w256P3CYo0gq9h+noe0Gon7WfqTr
-59UupTR3CKGzBKNtAArU4MqEwq4p/UNtmiRDNOQYJTXFJSHoHmR6C6z+qLXU6c2E
-JmtXOyl+tPpEMlg/U1BIzOlCKIGlIhqDR4Rs0V0dUuvClsC4MUkhI1zPoW7lmrp9
-GrMf/eQDyd8b4MNbeMXoQS6gE0qDe45RU8nPItsM5xgTYTT09+k=
-=EsOs
+iQIzBAEBCgAdFiEEAG6rXNrKaEe5/lvaWnBHsVF741QFAmshKfMACgkQWnBHsVF7
+41Qz7Q/+Kp87QQ2afA1mc7/Tm3eMplwxLbhYBMYNyZEdW0Gb5dZR+dFquG1mzwky
+cBxfjpvzi6c6+35SylQWJlCclsvG+osWmt+RM9h+H6lmRr2bF4qV3+VX2p+VvPRa
+ltKsO1a2hD8KEIzI/DqRNaTHq26HRdi6IEngN+qqtFg4vmCPkrQSqiDGvcumiKTS
+Yv6VDlyJe9/l4fbTfBQw3AUyd98j16FPBQk8RSxNV663289rpBo6s2LkfR3YeatB
+pFfpkilLbJ+FBZT5tppJzFa7MxsMI6173l5n8n/evkK6Z80lGG0xe5YtDOGShM3a
+i5yk53Nzu3ssUabCvTdt3Jzzs7lz2RUqjScY+1jQndAgt7DlY9Yg1UkLlZwmf111
+xjt0DnH/3dqfJR7bdEwA3LWSpzhZZglBZ9OMkfaICfWNPOkLNt1yep7YwNZtQBfj
+s5eRlx4J/E9GBs9dkGZzYcQB+ROvTwYVTuO0LqrNgCMZ1fgCVgbJJ9QXZbcrxL5s
+EMx4gP5IxAlg3dc4oP8sin/m3PucnJb8d/PVrJbPNB0N7v0rK9AKFcQbopWa202j
+esTnmoqSoKzu8V+oZQrpFwu4j7/uZbUcJXshe8vSBXA8oL1JiHf7ONQpGYGlSlDB
++vumRH4khrklQlU4GNgm/Oe8lh6jND8pPB+MHX2nkCKXELp4aeQ=
+=AJY0
 -----END PGP SIGNATURE-----

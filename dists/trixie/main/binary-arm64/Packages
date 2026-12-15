@@ -48,19 +48,19 @@ Description: DEEPX Runtime Library (pre-built binary package)
  installs cleanly and the wheel install step in postinst is skipped.
 
 Package: sixfab-dx
-Version: 3.5.1
+Version: 3.5.2
 Architecture: arm64
 Maintainer: Sixfab FAE <fae@sixfab.com>
 Pre-Depends: sixfab-dx-migrate (>= 1.0.0)
-Depends: libstdc++6, libc6, libdxrt-bin (>= 3.5.0), dxrt-driver-dkms (>= 2.7.0), python3, libopencv-highgui410, libopencv-videoio410
+Depends: libstdc++6, libc6, libdxrt-bin (>= 3.5.1), dxrt-driver-dkms (>= 2.7.1), python3, libopencv-highgui410, libopencv-videoio410
 Recommends: python3-venv, python3-numpy
 Priority: optional
 Section: libs
-Filename: pool/main/s/sixfab-dx/sixfab-dx_3.5.1_arm64.deb
-Size: 41082376
-SHA256: 9c2c15f02c90f3c8f34e4d4395bdab2e7c5b1090773d033c67fdbcbe6eb39022
-SHA1: 505a16c851e7cd6c84e88c03bbb7f863007905f0
-MD5sum: 969e2b5b236fa0bff749f3204e831471
+Filename: pool/main/s/sixfab-dx/sixfab-dx_3.5.2_arm64.deb
+Size: 41118678
+SHA256: ba3605dd8da941bf90f524d6391e230a1fae5c68f92126f316919e36603dcc01
+SHA1: ac1900230e773e6cf7eadcd7c9c586e5ab4aef4a
+MD5sum: 059c4e881c4b357bd6fa96a6c1cc1421
 Description: DeepX NPU user-space package for Raspberry Pi by Sixfab
  Sixfab user-space layer on top of the DEEPX runtime (libdxrt-bin) and
  kernel driver (dxrt-driver-dkms): demo application, sample model and
